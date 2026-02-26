@@ -1,3 +1,3 @@
 export default function ServerList() {
-    return <div style={{width: "200px"}}></div>;
+  return <div style={{ width: "200px" }}></div>;
 }
